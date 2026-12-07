@@ -56,6 +56,18 @@ describe("createAuth configuration", () => {
     expect(ids).toContain("polar");
   });
 
+  it("wires the polar plugin with checkout, portal, and webhooks", () => {
+    const auth = createAuth(env, db);
+    const polarPlugin = auth.options.plugins?.find((p) => p.id === "polar") as
+      | { endpoints?: Record<string, unknown> }
+      | undefined;
+    expect(polarPlugin?.endpoints?.checkout).toBeDefined();
+    expect(polarPlugin?.endpoints?.portal).toBeDefined();
+    expect(polarPlugin?.endpoints?.polarWebhooks).toBeDefined();
+    expect(polarPlugin?.endpoints?.meters).toBeUndefined();
+    expect(polarPlugin?.endpoints?.ingestion).toBeUndefined();
+  });
+
   it("organization plugin sendInvitationEmail does not require outbound email", async () => {
     const sendSpy = vi
       .spyOn(invitationEmail, "sendWorkspaceInvitationEmail")

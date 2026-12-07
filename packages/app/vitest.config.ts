@@ -24,6 +24,7 @@ const sharedMiniflare = {
     TOGGLES_BILLING_ENABLED: "true",
     TEST_POLAR_CHECKOUT_JSON: "",
     TEST_POLAR_SUBSCRIPTIONS_JSON: "",
+    TEST_POLAR_CUSTOMER_SESSION_JSON: "",
   },
 };
 
@@ -81,6 +82,10 @@ export default defineConfig({
       "@polar-sh/sdk/2026-10/services/subscriptions": path.join(
         __dirname,
         "api/tests/mocks/polarSubscriptions.ts",
+      ),
+      "@polar-sh/sdk/2026-10/services/customer_sessions": path.join(
+        __dirname,
+        "api/tests/mocks/polarCustomerSessions.ts",
       ),
     },
   },
