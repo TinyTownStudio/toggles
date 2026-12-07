@@ -28,7 +28,7 @@
   "dependencies": {
     "@better-auth/api-key": "^1.7.29",
     "@hono/node-server": "^2.1.11",
-    "@polar-sh/better-auth": "^2.1.5",
+    "@polar-sh/better-auth": "^3.0.0",
     "@polar-sh/sdk": "^1.4.0",
     "@preachjs/toast": "^0.0.6",
     "@preact/signals": "^2.11.4",
