@@ -64,8 +64,10 @@ describe("createAuth configuration", () => {
     expect(polarPlugin?.endpoints?.checkout).toBeDefined();
     expect(polarPlugin?.endpoints?.portal).toBeDefined();
     expect(polarPlugin?.endpoints?.polarWebhooks).toBeDefined();
-    expect(polarPlugin?.endpoints?.meters).toBeUndefined();
+    expect(polarPlugin?.endpoints?.meters).toBeDefined();
     expect(polarPlugin?.endpoints?.ingestion).toBeUndefined();
+    const metersEndpoint = polarPlugin?.endpoints?.meters as { path?: string } | undefined;
+    expect(metersEndpoint?.path).toBe("/customer/meters/list");
   });
 
   it("organization plugin sendInvitationEmail does not require outbound email", async () => {
