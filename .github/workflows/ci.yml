@@ -53,6 +53,9 @@ jobs:
       - name: Run tests
         run: pnpm run test:ci
 
+      - name: Run UI smoke tests
+        run: pnpm run test:ui
+
       - name: Coverage job summary
         run: >-
           node scripts/write-coverage-summary.mjs
