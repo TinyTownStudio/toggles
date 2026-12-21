@@ -47,7 +47,7 @@
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.72.0",
+    "@cloudflare/vite-plugin": "^2.2.0",
     "@cloudflare/vitest-pool-workers": "^0.23.0",
     "@cloudflare/workers-types": "^5.20261202.1",
     "@eslint/js": "^9.39.5",
