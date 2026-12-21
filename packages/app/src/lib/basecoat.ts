@@ -1,13 +1,3 @@
-declare global {
-  interface Window {
-    basecoat?: {
-      initAll: (options?: { force?: boolean }) => void;
-      start: () => void;
-      refresh: (element: Element) => void;
-    };
-  }
-}
-
 let loadPromise: Promise<void> | null = null;
 
 export function loadBasecoat(): Promise<void> {

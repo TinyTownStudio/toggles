@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.ui-test.tsbuildinfo",
+    "types": ["vite/client", "vitest/globals"]
+  },
+  "include": [
+    "src/**/*.smoke.test.tsx",
+    "src/test/**/*",
+    "src/types/**/*.d.ts",
+    "vitest.config.ui.ts"
+  ],
+  "exclude": []
+}
